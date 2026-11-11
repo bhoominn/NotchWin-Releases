@@ -8,11 +8,17 @@ pages, open it for a full workspace. Smooth, true-black, and light on your PC (t
 
 ## Install
 
+**Easiest:** download `NotchWin-Setup-<version>.exe` from [Releases](../../releases/latest) and run it. It installs
+for your account only (no administrator rights) and can start NotchWin with Windows.
+
+**Or by hand:**
+
 1. Download `notchwin.exe` from [Releases](../../releases/latest).
 2. Create the folder `%LOCALAPPDATA%\Programs\NotchWin` (paste that into the File Explorer address bar)
    and put `notchwin.exe` in it.
 3. Double-click it. The notch appears at the top of your screen and a tray icon is added.
-4. Open the Deck (see below) and paste your license key.
+
+Then open the Deck (see below) and paste your license key.
 
 Put it in that folder if you want automatic updates: only the copy in `%LOCALAPPDATA%\Programs\NotchWin`
 updates itself. No administrator rights are needed. Windows may show a SmartScreen warning the first time
@@ -26,7 +32,7 @@ Requires Windows 10 or 11.
 |---|---|
 | **Pill** | Always there: the clock in the middle, your battery on the left, music bars or an alert on the right when there is something to show. |
 | **Glance** | Hover the pill. Scroll the mouse wheel (or swipe sideways) to change pages. Moving away closes it. |
-| **Deck** | Click the button in the Glance header, press <kbd>Win</kbd> + <kbd>`</kbd>, or click the tray icon. <kbd>Esc</kbd> or a click outside closes it. |
+| **Deck** | Click the button in the Glance header, press <kbd>Win</kbd> + <kbd>`</kbd>, or click the tray icon. <kbd>Esc</kbd> or a click outside closes it. It opens on the tab you used last, even after a restart. Clicking a Glance page that has its own tab (to-do, water, world, calendar...) opens that tab. |
 | **Menu** | Right-click the notch or the tray icon. |
 
 If <kbd>Win</kbd> + <kbd>`</kbd> is taken by another program, use <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>N</kbd>.
@@ -53,6 +59,21 @@ If <kbd>Win</kbd> + <kbd>`</kbd> is taken by another program, use <kbd>Ctrl</kbd
 - **System:** live CPU and RAM usage, and a **RAM cleaner** button that gives back unused memory (it never closes anything).
   A CPU graph of the last minute, the programs using the most memory, and (on laptops) your battery: how long since
   you last charged, how long you have run on battery this session, and a graph of how fast it drains.
+  Click the **×** next to a program twice to end it (Windows' own programs can't be ended from here), or the
+  small pulse icon to open Task Manager.
+- **Space: see what fills your drive.** Click **Disk space** in the System tab, or right-click > **Space**. It opens
+  full screen in its own window:
+  - **Storage:** how full each drive is, the biggest places on it, and ways to free up space (old installers in
+    Downloads, big files you haven't touched in a year, duplicate files, the Recycle Bin). Explore every folder
+    biggest first, see a map of a folder, or browse **Files by type** (videos, pictures, music, documents, archives,
+    design files, code and data). **Duplicate files** are checked byte by byte, sorted by type, and **All copies**
+    shows every copy in File Explorer. Tick several items and move them to the Recycle Bin at once.
+  - **Apps:** your installed apps with their icons, biggest first. **Uninstall** runs the app's own uninstaller,
+    then shows what it left behind (folders, shortcuts, settings) for you to review. **Find old leftovers** finds
+    traces of apps you removed before. Click an app to see what it keeps on your PC first.
+  - **Safe by design:** nothing is deleted outright. Files go to the Recycle Bin, removed settings are backed up
+    first and **Restore** puts them back for 30 days, and Windows and app files are hidden and protected.
+    Choose a folder to look through and the last three stay as cards; several drives can be scanned at once.
 - **Dev tab:** a calculator and developer tools, all running on your PC (nothing you type is sent anywhere or stored).
   - **Calculator:** a keypad with a live answer, brackets, square root, powers, sin, cos, tan, logs, memory keys
     and a history you can click to bring a sum back. Percent works like a real calculator (`200 + 10%` is 220).
@@ -128,6 +149,9 @@ Windows account only. It connects to the internet only to:
   `api.cloudflare.com`, `api.gumroad.com` or `api.revenuecat.com`, but only for a service you connect. The token you paste is checked with that service,
   kept only if it is accepted, stored encrypted for your Windows account only, and sent to that service and
   nowhere else. **Deck > Dev > Disconnect** deletes it.
+
+Space reads your drives and installed apps only on your PC: file names, sizes and what it finds are never sent
+anywhere or logged.
 
 It does not log your keys or tokens, and it uses no keyboard hook.
 
