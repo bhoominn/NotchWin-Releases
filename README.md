@@ -42,6 +42,30 @@ If <kbd>Win</kbd> + <kbd>`</kbd> is taken by another program, use <kbd>Ctrl</kbd
 - **Clipboard history:** text, links, code and images you copy, colour-coded by kind (links in blue with their site
   name), searchable, click to copy back. Items that
   password managers mark private are never recorded, and you can pause recording from the menu.
+  - **Clipboard peek:** copy a timestamp, colour, JWT, UUID, IP address, file path or Base64 and the pill says what
+    it is for a few seconds (the date, a colour swatch, when a token expires, the decoded text...).
+  - **Secret guard:** API keys, tokens, private keys and passwords you copy are never saved in the history; the pill
+    warns you and the clipboard is cleared after a minute unless you copy something else. (Windows' own Win + V
+    history may still keep them.) Both can be turned off in **Deck > Settings > Clipboard**.
+- **Prompts, pasted anywhere:** keep the text you type again and again (AI prompts, replies, snippets) in the Deck's
+  **Prompts** tab. Press <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>P</kbd> in any app, type a few letters and press
+  Enter: the prompt is typed where your cursor was. `{date}`, `{time}` and `{clipboard}` are filled in, and what you
+  had copied comes back a moment later. Prompts save while you type and are stored encrypted.
+- **Screen capture:** press <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>S</kbd>, the camera button in the Glance header, or
+  right-click > **Capture the screen**. Drag a box or click a window, mark it up with arrows, boxes, text or a pen,
+  then Copy, Save (to Pictures\NotchWin) or put it on the Shelf. Nothing is uploaded.
+- **Tools tab** in the Deck:
+  - **Teleprompter:** write a script and press **Present**. The pill becomes a reading band right under your webcam
+    and scrolls at the speed you choose (<kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>Space</kbd> pauses). Screen sharing,
+    recordings and screenshots don't show it.
+  - **Eye care** (off until you turn it on): 20-20-20 breaks on the pill that never interrupt a call, a focus
+    session or a fullscreen game, and a warmer, dimmer screen in the evening (also right-click > **Warm screen**).
+    Use this or Windows' Night light, not both.
+  - **Whiteboard:** sketch with a pen, highlighter, arrows, boxes and text; **Copy image** puts just what you drew
+    on the clipboard. The board is kept between runs.
+  - **Disk Space** (see Space below).
+- **Camera and microphone light:** a green dot on the pill while an app uses the camera, orange for the microphone,
+  and a short note naming the app when it starts.
 - **File shelf:** drag files onto the notch to park them, drag them out to any app later.
 - **Tray tab:** every shelved file in one grid, with image tools right on the tile:
   - **Convert** an image between PNG, JPG and BMP (the original is never changed).
@@ -55,6 +79,7 @@ If <kbd>Win</kbd> + <kbd>`</kbd> is taken by another program, use <kbd>Ctrl</kbd
   long break; it waits for you when time is up. During a focus session the pill shows the time left, with a red
   focus mark, instead of the clock.
 - **Calendar:** a month view with public holidays for your country (chosen in **Deck > Settings > Calendar**).
+  Hover a day to light up its holidays, or a holiday to light up its day.
 - **Clock and world clock:** several clock styles, and up to 8 cities.
 - **System:** live CPU and RAM usage, and a **RAM cleaner** button that gives back unused memory (it never closes anything).
   A CPU graph of the last minute, the programs using the most memory, and (on laptops) your battery: how long since
@@ -80,6 +105,11 @@ If <kbd>Win</kbd> + <kbd>`</kbd> is taken by another program, use <kbd>Ctrl</kbd
     You can also just type on your keyboard.
   - **JSON** (format or minify), **Base64** and **URL** (encode or decode), **JWT** (read the header and
     payload and see when it expires), **UUID** (a fresh random one) and **Hash** (MD5, SHA-1, SHA-256, SHA-512).
+  - **Ports:** the dev servers running on your PC (Node, Python, databases, Docker...), with the project they belong
+    to and whether they are open to your network. **Open** opens one in the browser, **End** (click twice) stops it.
+- **Tell me when it's done:** click the bell next to a program in **Dev > Ports** or the System tab's memory list and
+  the pill tells you when it finishes and how long it ran (or its exit code if it failed). Handy for long builds and
+  exports.
 - **GitHub, Vercel and Cloudflare status**, in the same Dev tab. Connect each one by creating a token on its
   website and pasting it (the Dev tab links to the right page and lists the permissions to give):
   - **GitHub:** your most recently pushed repositories with their open pull requests and whether CI is passing,
@@ -105,6 +135,9 @@ If <kbd>Win</kbd> + <kbd>`</kbd> is taken by another program, use <kbd>Ctrl</kbd
   then update only when you open the Glance or the Dev tab.
 - **Stays out of the way:** it hides while a fullscreen app or game is in front, and fades away over
   browser tabs at the top of the screen until you pause on the top edge.
+
+**Language:** English or Japanese (a first draft), in **Deck > Settings > General > Language**; it follows Windows
+by default and switches at once. The tool windows (Space, Capture, Whiteboard) are still in English.
 
 **Your own shortcuts:** in **Deck > Settings > Shortcuts**, give any Deck tab its own keyboard shortcut (for
 example Ctrl + Alt + M for Media) and it opens straight to that tab from anywhere; press it again to close.
@@ -145,10 +178,14 @@ Windows account only. It connects to the internet only to:
 - check and renew your license, and look for updates;
 - fetch song lyrics (title, artist, album and length only, from lrclib.net);
 - read your AI usage from each tool's own service, using the sign-in that tool already has (never stored or sent anywhere else);
+- show the maker's other apps in **Settings > About** (a plain download of a list, nothing about you is sent);
 - read your GitHub, Vercel, Cloudflare, Gumroad or RevenueCat data from `api.github.com`, `api.vercel.com`,
   `api.cloudflare.com`, `api.gumroad.com` or `api.revenuecat.com`, but only for a service you connect. The token you paste is checked with that service,
   kept only if it is accepted, stored encrypted for your Windows account only, and sent to that service and
   nowhere else. **Deck > Dev > Disconnect** deletes it.
+
+Prompts, scripts and the whiteboard are stored encrypted for your Windows account. Clipboard peek, Ports and the
+camera and microphone light work entirely on your PC.
 
 Space reads your drives and installed apps only on your PC: file names, sizes and what it finds are never sent
 anywhere or logged.
