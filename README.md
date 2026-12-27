@@ -4,7 +4,7 @@ A notch for the top of your Windows screen. A small pill shows the time and batt
 pages, open it for a full workspace. Smooth, true-black, and light on your PC (typically under 20 MB of memory when idle).
 
 **Download:** the latest `notchwin.exe` is on the [Releases](../../releases/latest) page.
-**Buy a license:** [NotchWin on Gumroad](https://bhoominn.gumroad.com/l/notchwin)
+**Free to use.** An optional Pro key unlocks more: [NotchWin on Gumroad](https://bhoominn.gumroad.com/l/notchwin)
 
 ## Install
 
@@ -18,7 +18,7 @@ for your account only (no administrator rights) and can start NotchWin with Wind
    and put `notchwin.exe` in it.
 3. Double-click it. The notch appears at the top of your screen and a tray icon is added.
 
-Then open the Deck (see below) and paste your license key.
+That is all: NotchWin works without a license key. If you have a Pro key, see [License](#license) below.
 
 Put it in that folder if you want automatic updates: only the copy in `%LOCALAPPDATA%\Programs\NotchWin`
 updates itself. No administrator rights are needed. Windows may show a SmartScreen warning the first time
@@ -56,8 +56,11 @@ If <kbd>Win</kbd> + <kbd>`</kbd> is taken by another program, use <kbd>Ctrl</kbd
   then Copy, Save (to Pictures\NotchWin) or put it on the Shelf. Nothing is uploaded.
 - **Tools tab** in the Deck:
   - **Teleprompter:** write a script and press **Present**. The pill becomes a reading band right under your webcam
-    and scrolls at the speed you choose (<kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>Space</kbd> pauses). Screen sharing,
-    recordings and screenshots don't show it.
+    and **follows your voice**: the line you are reading stays bright in the middle, it waits when you pause, and it
+    finds you again when you skip ahead. Works for scripts in English, German, French and Spanish when Windows has
+    speech recognition for that language; otherwise, or with the band's microphone button off, it scrolls at the speed
+    you choose. <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>Space</kbd> pauses. Screen sharing, recordings and screenshots
+    don't show it.
   - **Eye care** (off until you turn it on): 20-20-20 breaks on the pill that never interrupt a call, a focus
     session or a fullscreen game, and a warmer, dimmer screen in the evening (also right-click > **Warm screen**).
     Use this or Windows' Night light, not both.
@@ -136,6 +139,9 @@ If <kbd>Win</kbd> + <kbd>`</kbd> is taken by another program, use <kbd>Ctrl</kbd
 - **Stays out of the way:** it hides while a fullscreen app or game is in front, and fades away over
   browser tabs at the top of the screen until you pause on the top edge.
 
+**Themes** (Pro): in **Deck > Settings > Theme**, choose Graphite, Aurora, Ocean or Accent Glass (your Windows accent
+colour), which show your blurred wallpaper through the notch, or Frost, a light one. Black is the default.
+
 **Language:** English or Japanese (a first draft), in **Deck > Settings > General > Language**; it follows Windows
 by default and switches at once. The tool windows (Space, Capture, Whiteboard) are still in English.
 
@@ -149,13 +155,15 @@ right-click menu.
 
 ## License
 
-NotchWin is a one-time purchase: no subscription. It needs a license key from Gumroad. Open the Deck, click **Paste**, and the key is activated for this
-PC. To move NotchWin to another PC, use **Deck > Settings > License > Remove from this PC** first (or "Move it
+NotchWin is free to use without a key. A key from Gumroad (a one-time purchase, no subscription) unlocks **Pro**: the
+teleprompter, eye care, the whiteboard, the themes, and GitHub, Vercel, Cloudflare, Gumroad and RevenueCat with their
+Sales card, status dot and alerts. Choose any Pro feature, or **Deck > Settings > License**, then click **Paste**, and
+the key is activated for this PC. To move Pro to another PC, use **Deck > Settings > License > Remove from this PC** first (or "Move it
 here" on the new PC, up to 2 moves a month). Lost your key? Find it in your [Gumroad library](https://gumroad.com/library).
 
 One key works on one PC at a time. NotchWin checks the license quietly once a day and keeps working offline
-for up to 14 days; after that it asks you to reconnect. Keep your PC's date and time correct: if the clock is
-set back, NotchWin locks until it is right again.
+for up to 14 days; after that Pro asks you to reconnect. Keep your PC's date and time correct: if the clock is
+set back, Pro locks until it is right again. Everything free keeps working.
 
 ## Updates
 
@@ -187,6 +195,10 @@ Windows account only. It connects to the internet only to:
 Prompts, scripts and the whiteboard are stored encrypted for your Windows account. Clipboard peek, Ports and the
 camera and microphone light work entirely on your PC.
 
+The teleprompter uses your microphone only while it follows your voice: from the countdown until the script pauses, ends
+or closes. Windows' own offline speech recognition matches your words on your PC; nothing is recorded, stored or sent.
+The microphone button on the band turns this off.
+
 Space reads your drives and installed apps only on your PC: file names, sizes and what it finds are never sent
 anywhere or logged.
 
@@ -194,7 +206,7 @@ It does not log your keys or tokens, and it uses no keyboard hook.
 
 ## Start with Windows / quit / uninstall
 
-- **Start with Windows:** right-click > **Start with Windows**.
+- **Start with Windows:** right-click > **Start with Windows**. New users are also asked once, on the pill.
 - **Hide the notch:** right-click the notch or the tray icon > **Hide notch**. It shrinks to a thin line at the top of
   the screen; click the line (or the tray icon) to bring it back.
 - **Quit:** right-click > **Quit NotchWin**.
