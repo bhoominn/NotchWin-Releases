@@ -3,12 +3,12 @@
 A notch for the top of your Windows screen. A small pill shows the time and battery; hover it for quick
 pages, open it for a full workspace. Smooth, true-black, and light on your PC (typically under 20 MB of memory when idle).
 
-**Download:** [get NotchWin from the Microsoft Store](https://apps.microsoft.com/detail/9NW134G1K9BW).
+**Download:** [get NotchWin from the Microsoft Store](https://apps.microsoft.com/detail/9NW134G1K9BW?cid=readme&utm_source=github&utm_medium=readme&utm_campaign=notchwin-download).
 **Free to use.** An optional Pro key unlocks more: [NotchWin on Gumroad](https://bhoominn.gumroad.com/l/notchwin)
 
 ## Install
 
-1. Open [NotchWin in the Microsoft Store](https://apps.microsoft.com/detail/9NW134G1K9BW) and click **Download** (or **Get**).
+1. Open [NotchWin in the Microsoft Store](https://apps.microsoft.com/detail/9NW134G1K9BW?cid=readme&utm_source=github&utm_medium=readme&utm_campaign=notchwin-download) and click **Download** (or **Get**).
 2. Start it from the Start menu. The notch appears at the top of your screen and a tray icon is added.
 
 That is all: NotchWin works without a license key. If you have a Pro key, see [License](#license) below.
