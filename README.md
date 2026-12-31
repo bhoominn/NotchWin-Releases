@@ -3,28 +3,20 @@
 A notch for the top of your Windows screen. A small pill shows the time and battery; hover it for quick
 pages, open it for a full workspace. Smooth, true-black, and light on your PC (typically under 20 MB of memory when idle).
 
-**Download:** the latest `notchwin.exe` is on the [Releases](../../releases/latest) page.
+**Download:** [get NotchWin from the Microsoft Store](https://apps.microsoft.com/detail/9NW134G1K9BW).
 **Free to use.** An optional Pro key unlocks more: [NotchWin on Gumroad](https://bhoominn.gumroad.com/l/notchwin)
 
 ## Install
 
-**Easiest:** download `NotchWin-Setup-<version>.exe` from [Releases](../../releases/latest) and run it. It installs
-for your account only (no administrator rights) and can start NotchWin with Windows.
-
-**Or by hand:**
-
-1. Download `notchwin.exe` from [Releases](../../releases/latest).
-2. Create the folder `%LOCALAPPDATA%\Programs\NotchWin` (paste that into the File Explorer address bar)
-   and put `notchwin.exe` in it.
-3. Double-click it. The notch appears at the top of your screen and a tray icon is added.
+1. Open [NotchWin in the Microsoft Store](https://apps.microsoft.com/detail/9NW134G1K9BW) and click **Download** (or **Get**).
+2. Start it from the Start menu. The notch appears at the top of your screen and a tray icon is added.
 
 That is all: NotchWin works without a license key. If you have a Pro key, see [License](#license) below.
 
-Put it in that folder if you want automatic updates: only the copy in `%LOCALAPPDATA%\Programs\NotchWin`
-updates itself. No administrator rights are needed. Windows may show a SmartScreen warning the first time
-because the app is new; choose **More info > Run anyway**.
+If you installed NotchWin from this page before, quit it (right-click > **Quit NotchWin**) and remove that copy
+before you start the Store version.
 
-Requires Windows 10 or 11.
+Requires Windows 10 or 11 (64-bit).
 
 ## Using it
 
@@ -97,10 +89,10 @@ If <kbd>Win</kbd> + <kbd>`</kbd> is taken by another program, use <kbd>Ctrl</kbd
     design files, code and data). **Duplicate files** are checked byte by byte, sorted by type, and **All copies**
     shows every copy in File Explorer. Tick several items and move them to the Recycle Bin at once.
   - **Apps:** your installed apps with their icons, biggest first. **Uninstall** runs the app's own uninstaller,
-    then shows what it left behind (folders, shortcuts, settings) for you to review. **Find old leftovers** finds
+    then shows what it left behind (folders, shortcuts) for you to review. **Find old leftovers** finds
     traces of apps you removed before. Click an app to see what it keeps on your PC first.
-  - **Safe by design:** nothing is deleted outright. Files go to the Recycle Bin, removed settings are backed up
-    first and **Restore** puts them back for 30 days, and Windows and app files are hidden and protected.
+  - **Safe by design:** nothing is deleted outright. What you remove goes to the Recycle Bin, and Windows and app
+    files are hidden and protected.
     Choose a folder to look through and the last three stay as cards; several drives can be scanned at once.
 - **Dev tab:** a calculator and developer tools, all running on your PC (nothing you type is sent anywhere or stored).
   - **Calculator:** a keypad with a live answer, brackets, square root, powers, sin, cos, tan, logs, memory keys
@@ -167,23 +159,14 @@ set back, Pro locks until it is right again. Everything free keeps working.
 
 ## Updates
 
-NotchWin checks for a newer version about 45 seconds after it starts and then once a day. A new version is
-downloaded, verified and swapped in quietly; it takes effect the next time NotchWin starts. Nothing
-interrupts you.
-
-- Check by hand: **Deck > Settings > About > Check for updates**, or right-click > **Check for updates now**.
-- Use it right away: once a new version is downloaded, the button becomes **Restart now** (or right-click >
-  **Restart to update**). NotchWin closes and opens again on the new version.
-- Turn it off: right-click > untick **Update automatically**.
-- Or download the newest `notchwin.exe` from [Releases](../../releases/latest) and replace the old one
-  (quit NotchWin first from the right-click menu).
+The Microsoft Store updates NotchWin for you.
 
 ## Privacy
 
 NotchWin keeps your data on your PC. There is no account to create and no tracking or analytics. Clipboard history, to-dos and the license are stored encrypted for your
 Windows account only. It connects to the internet only to:
 
-- check and renew your license, and look for updates;
+- check and renew your license;
 - fetch song lyrics (title, artist, album and length only, from lrclib.net);
 - read your AI usage from each tool's own service, using the sign-in that tool already has (never stored or sent anywhere else);
 - show the maker's other apps in **Settings > About** (a plain download of a list, nothing about you is sent);
@@ -210,8 +193,7 @@ It does not log your keys or tokens, and it uses no keyboard hook.
 - **Hide the notch:** right-click the notch or the tray icon > **Hide notch**. It shrinks to a thin line at the top of
   the screen; click the line (or the tray icon) to bring it back.
 - **Quit:** right-click > **Quit NotchWin**.
-- **Uninstall:** turn off *Start with Windows*, quit, then delete `%LOCALAPPDATA%\Programs\NotchWin`.
-  Settings and data live in `%APPDATA%\NotchWin` and `%LOCALAPPDATA%\NotchWin`; delete them too for a clean removal.
+- **Uninstall:** quit, then uninstall NotchWin from **Windows Settings > Apps > Installed apps**.
 
 ## Help
 
